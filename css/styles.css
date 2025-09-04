@@ -366,6 +366,7 @@ section {
 
 .casePhotos {
   padding: 25px 30px;
+  overflow: hidden;
 }
 
 .casePhotos .sectionBox {
@@ -470,6 +471,7 @@ opacity: 1;                      /* 淡入 */
 .contactForm {
   margin: 15px 0px;
   padding: 18px 25px 0px 25px;
+  overflow: hidden;
 }
 
 .contactForm .sectionBox {

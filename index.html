@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/aos.css">
 </head>
 
 <body>
@@ -62,7 +63,7 @@
         <div class="sectionBox">
             <!-- 冷氣安裝 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-up">
                 <img src="images/service/冷氣安裝s1-1.jpg" alt="" class="image">
                 <div class="content">
                     <img src="images/service/冷氣安裝s1.jpg" alt="">
@@ -74,7 +75,7 @@
 
             <!-- 冷氣維修 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-up">
                 <img src="images/service/冷氣維修s2-2.jpg" alt="" class="image">
                 <div class="content">
                     <img src="images/service/冷氣維修s2.jpg" alt="">
@@ -85,7 +86,7 @@
 
             <!-- 冷氣清洗 -->
 
-            <div class="box">
+            <div class="box " data-aos="fade-up">
                 <img src="images/service/冷氣清洗s3-3.jpg" alt="" class="image">
                 <div class="content">
                     <img src="images/service/冷氣清洗s3.jpg" alt="">
@@ -108,7 +109,7 @@
         </h2>
         <div class="sectionBox">
             <!-- 窗行冷氣價格 -->
-            <div class="box">
+            <div class="box" data-aos="zoom-in" data-aos-delay="100">
                 <span class="price">$ 1萬5千↑</span>
                 <img src="images/冷氣機型/窗型冷氣去背.png" alt="">
                 <h4>窗型冷氣</h4>
@@ -135,7 +136,7 @@
             </div>
 
             <!-- 變頻冷氣價格 -->
-            <div class="box">
+            <div class="box" data-aos="zoom-in" data-aos-delay="300">
                 <span class="price">$ 2萬6千↑</span>
                 <img src="images/冷氣機型/變頻冷氣去背.png" alt="">
                 <h4>變頻冷氣</h4>
@@ -162,7 +163,7 @@
             </div>
 
             <!-- 移動式冷氣價格 -->
-            <div class="box">
+            <div class="box" data-aos="zoom-in" data-aos-delay="500">
                 <span class="price">$ 1萬8千↑</span>
                 <img src="images/冷氣機型/移動式冷氣去背.png" alt="">
 
@@ -203,7 +204,7 @@
         <div class="sectionBox">
             <!-- 第一張案例 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-right" data-aos-offset="150" data-aos-easing="ease-in-sine">
                 <img src="images/精選案例/1移動.jpg" alt="">
                 <div class="content">
                     <h4>客廳直立式冷氣 </h4>
@@ -213,7 +214,7 @@
 
             <!-- 第二張案例 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-left" data-aos-offset="150" data-aos-easing="ease-in-sine" data-aos-delay="100">
                 <img src="images/精選案例/2.變頻01.jpg" alt="">
                 <div class="content">
                     <h4>臥室變頻冷氣 </h4>
@@ -223,7 +224,7 @@
 
             <!-- 第三張案例 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-right" data-aos-offset="150" data-aos-easing="ease-in-sine" data-aos-delay="200">
                 <img src="images/精選案例/3窗型.jpg" alt="">
                 <div class="content">
                     <h4>小套房窗型冷氣 </h4>
@@ -233,7 +234,7 @@
 
             <!-- 第四張案例 -->
 
-            <div class="box">
+            <div class="box" data-aos="fade-left" data-aos-offset="150" data-aos-easing="ease-in-sine" data-aos-delay="300">
                 <img src="images/精選案例/4變頻02.jpg" alt="">
                 <div class="content">
                     <h4>客廳變頻冷氣 </h4>
@@ -255,7 +256,7 @@
 
         <div class="sectionBox">
             <!-- 第一個評論 -->
-            <div class="box">
+            <div class="box" data-aos="fade-up">
                 <img src="images/客戶評論/莊小姐.jpg" alt="">
 
                 <p class="name">莊小姐</p>
@@ -269,7 +270,7 @@
             </div>
 
             <!-- 第二個評論 -->
-            <div class="box">
+            <div class="box" data-aos="fade-up">
                 <img src="images/客戶評論/張先生.jpg" alt="">
 
                 <p class="name">張先生</p>
@@ -283,7 +284,7 @@
             </div>
 
             <!-- 第三個評論 -->
-            <div class="box">
+            <div class="box" data-aos="fade-up">
                 <img src="images/客戶評論/陳小姐.jpg" alt="">
 
                 <p class="name">陳小姐</p>
@@ -308,10 +309,10 @@
         </h2>
 
         <div class="sectionBox">
-            <div class="mystore">
+            <div class="mystore" >
                 <img src="images/contactroom.jpg" alt="">
             </div>
-            <form action="">
+            <form action="" >
                 <div class="inputbox">
                     <input type="text" placeholder="姓名">
 
@@ -358,6 +359,11 @@
 
 
 </body>
+<script src="js/aos.js"></script>
 <script src="js/script.js"></script>
+
+<script>
+      AOS.init();
+</script>
 
 </html>
